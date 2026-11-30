@@ -20,19 +20,19 @@ Java를 이용하여 Singleton 패턴을 구현하고,
 
 ### 컴파일
 
-'''bash
+```bash
 javac Singleton.java Main.java
-'''
+```
 
 ### 실행
 
-'''bash
+```bash
 java Main
-'''
+```
 
 ## 5. 실행 결과
 
-'''text
+```text
  $ java Main
 Same instance: true
 Before invrement:
@@ -41,7 +41,7 @@ b.count: 0
 After increment:
 a.count: 1
 b.count: 1
-'''
+```
 
 ## 6. Singleton 구현 원리
 
